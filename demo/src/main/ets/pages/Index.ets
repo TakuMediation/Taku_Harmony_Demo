@@ -145,12 +145,12 @@ struct Index {
       appKey: this.APP_KEY,
       networkLogDebug: true,
       customGroupConfig: customGroupConfig,
-      personalizedAdStatus: this.personalizedAdEnabled ? AT_PERSONALIZED_AD.ALLOW : AT_PERSONALIZED_AD.LIMIT,//Recommended to set AT_PERSONALIZED_AD.ALLOW
       // privacyConfig: {
       //   disableDeviceInfos: [ATDeviceInfo.MAC,ATDeviceInfo.ODID]
       // }
     }
     // console.debug("init sdk start " + AGENT_EVENT_TYPE.INIT_CALLED.valueOf());
+    ATSDK.setPersonalizedAdStatus(AT_PERSONALIZED_AD.ALLOW);
     ATSDK.init(getContext().getApplicationContext(), configuration);
     ATSDK.start().then((result) => {
       this.isInitSdkSucceed = true;

@@ -15,6 +15,7 @@
     "abilities": [
       {
         "name": "EntryAbility",
+        "orientation": "auto_rotation",
         "srcEntry": "./ets/entryability/EntryAbility.ets",
         "description": "$string:EntryAbility_desc",
         "icon": "$media:anythink_app_icon",
